@@ -1,0 +1,83 @@
+// German texts. This file defines the shape every other language must follow.
+export const de = {
+  location: {
+    checking: 'Standort wird ermittelt …',
+    requiredTitle: 'Standort benötigt',
+    deniedMessage:
+      'simple-weather zeigt das Wetter für deinen aktuellen Ort und braucht dafür deinen Standort.',
+    servicesOffMessage:
+      'Die Standortdienste sind ausgeschaltet. Bitte schalte sie in den Einstellungen ein.',
+    unavailableMessage: 'Dein Standort konnte gerade nicht ermittelt werden.',
+    allow: 'Standort erlauben',
+    openSettings: 'Einstellungen öffnen',
+    retry: 'Erneut versuchen',
+    currentPlace: 'Aktueller Standort',
+  },
+  weather: {
+    loading: 'Wetter wird geladen …',
+    errorTitle: 'Wetter nicht verfügbar',
+    errorNetwork: 'Keine Verbindung. Bitte prüfe deine Internetverbindung.',
+    errorServer: 'Der Wetterdienst antwortet gerade nicht. Bitte versuche es später.',
+    retry: 'Erneut versuchen',
+    updatedAt: 'Aktualisiert {time}',
+    maxMin: 'Max {max} · Min {min}',
+    now: 'Jetzt',
+    today: 'Heute',
+    hourlyTitle: 'Nächste Stunden',
+    dailyTitle: '7 Tage',
+    attribution: 'Wetterdaten: Open-Meteo.com',
+    tiles: {
+      rain: 'Regen',
+      rainChance: '{chance} Chance',
+      sun: 'Sonne',
+      sunOfDaylight: 'von {hours} Tag',
+      uvMax: 'UV max',
+    },
+    rows: {
+      temperature: 'Temp',
+      rainChance: 'Regen',
+      rainAmount: 'l/m²',
+      uv: 'UV',
+      sun: 'Sonne',
+    },
+    day: {
+      sunshine: '{hours} Sonne',
+      uv: 'UV {uv}',
+    },
+    conditions: {
+      clear: 'Klar',
+      partlyCloudy: 'Teilweise bewölkt',
+      cloudy: 'Bewölkt',
+      fog: 'Nebel',
+      drizzle: 'Nieselregen',
+      rain: 'Regen',
+      snow: 'Schnee',
+      thunderstorm: 'Gewitter',
+    },
+    uvLevels: {
+      low: 'Niedrig',
+      moderate: 'Mäßig',
+      high: 'Hoch',
+      veryHigh: 'Sehr hoch',
+      extreme: 'Extrem',
+    },
+    a11y: {
+      hour: '{time}: {temperature}, {condition}. Regen {chance}, {rain}. UV {uv}. Sonne {sun}.',
+      day: '{day}: {min} bis {max}, {condition}. Regen {chance}, {rain}. Sonne {sun}. UV {uv}.',
+      sunMinutes: '{minutes} Minuten',
+    },
+  },
+  units: {
+    rain: '{value} l/m²',
+    hours: '{value} h',
+  },
+  weekdays: {
+    sun: 'So',
+    mon: 'Mo',
+    tue: 'Di',
+    wed: 'Mi',
+    thu: 'Do',
+    fri: 'Fr',
+    sat: 'Sa',
+  },
+} as const;

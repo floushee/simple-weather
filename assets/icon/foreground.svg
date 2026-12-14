@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <title>simple-weather</title>
+  <!-- Scaled to stay inside Android's 66dp adaptive-icon safe zone. -->
+  <g transform="translate(54 54) scale(0.8) translate(-54.5 -52.5)">
+    <circle cx="64" cy="42" r="15" fill="#FBBF24"/>
+    <path d="M34 78h40a12 12 0 0 0 1-23.9A17 17 0 0 0 42 57a10.5 10.5 0 0 0-8 21z" fill="#FFFFFF"/>
+  </g>
+</svg>
